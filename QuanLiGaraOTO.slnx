@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BLL/BLL.csproj" Id="82d01095-9088-46e8-8564-2f661a5bc4f4" />
+  <Project Path="DAL/DAL.csproj" Id="d80ea5fc-6810-44b0-86b5-ebeafa8b5161" />
+  <Project Path="DTO/DTO.csproj" Id="2bd1a572-c46a-445b-a1e5-622e19969704" />
+  <Project Path="QuảnLiGaraOTO/QuảnLiGaraOTO.csproj" Id="cf0fd03e-5d13-41c5-9ac7-c917296c689e" />
+</Solution>
